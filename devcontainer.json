@@ -1,0 +1,5 @@
+{
+  "build": { "dockerfile": "../Dockerfile", "context": ".." },
+  "forwardPorts": [10000],
+  "postStartCommand": "setsid nohup bash /start.sh > /tmp/desktop.log 2>&1 &"
+}
